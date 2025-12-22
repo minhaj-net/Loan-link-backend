@@ -306,7 +306,7 @@ async function run() {
       }
     });
 
-    // Cancel My Application
+    // Cancel My Application at Delete Method
     app.delete("/application-loan/my-application/:id", async (req, res) => {
       const id = req.params.id;
       const query = { _id: new ObjectId(id) };
