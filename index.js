@@ -246,7 +246,7 @@ async function run() {
                 product_data: {
                   name: `Application Fee for Loan: ${loanInfo}`,
                 },
-                unit_amount: 1000, // $10.00 in cents
+                unit_amount: 1000, // $10.00 in cents for payment on stripe
               },
               quantity: 1,
             },
