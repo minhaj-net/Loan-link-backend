@@ -281,7 +281,7 @@ async function run() {
             $set: {
               applicationFee: "Paid",
               paymentDetails: {
-                transactionId: session.payment_intent, // Or session.id depending on what you want
+                transactionId: session.payment_intent, 
                 amount: session.amount_total / 100,
                 currency: session.currency,
                 paymentDate: new Date().toISOString(),
