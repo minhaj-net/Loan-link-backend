@@ -70,7 +70,7 @@ async function run() {
       const result = await userCollection.findOne({ email });
       res.send({ role: result?.role });
     });
-    // get all users
+    // get all users from database
     app.get("/users", async (req, res) => {
       const result = await userCollection.find().toArray();
       res.send(result);
