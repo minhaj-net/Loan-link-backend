@@ -115,7 +115,7 @@ async function run() {
       const { id } = req.params;
       const query = { _id: new ObjectId(id) };
       const result = await loansCollection.findOne(query);
-
+        //deploy test
       console.log(id);
       res.send(result);
     });
