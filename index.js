@@ -268,7 +268,7 @@ async function run() {
       }
     });
 
-    // Verify Payment and Update Database
+    // Verify Payment and Update Database in case out
     app.post("/payment/success", async (req, res) => {
       const { sessionId, loanId } = req.body;
 
