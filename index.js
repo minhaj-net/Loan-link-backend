@@ -229,7 +229,7 @@ async function run() {
       const result = await applicationCollection.find(query).toArray();
       res.send(result);
     });
-    // STRIPE PAYMENT START
+    // STRIPE PAYMENT Running
     const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
 
     // Create Payment Intent/Checkout Session
