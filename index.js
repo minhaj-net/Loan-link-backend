@@ -115,7 +115,6 @@ async function run() {
       const { id } = req.params;
       const query = { _id: new ObjectId(id) };
       const result = await loansCollection.findOne(query);
-        //deploy test
       console.log(id);
       res.send(result);
     });
@@ -125,7 +124,7 @@ async function run() {
         const loanData = req.body;
         console.log("Received:", loanData);
 
-        // Example: Database e insert (MongoDB হলে)
+        // Example: Database e insert 
         const result = await applicationCollection.insertOne(loanData);
 
         res.status(201).send({
