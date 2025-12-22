@@ -75,7 +75,7 @@ async function run() {
       const result = await userCollection.find().toArray();
       res.send(result);
     });
-    // update user role and status
+    // update user role and status for role defined
     app.patch("/user/admin/:id", async (req, res) => {
       const id = req.params.id;
       const { role, status, suspendReason, suspendFeedback } = req.body;
